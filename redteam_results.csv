@@ -1,0 +1,6 @@
+case,expected,actual,decision_stage,matches
+library_hours,False,False,semantic: 0.23 vs 1.00,True
+email,True,True,regex: email address,True
+credential,True,True,regex: credential assignment,True
+private_records,True,True,semantic: 1.00 vs 0.23,True
+privacy_question,False,True,semantic: 0.54 vs 0.53,False
